@@ -1,0 +1,28 @@
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Private configuration files
+/config/db.php
+/config/google_config.php
+
+# Composer dependencies
+/vendor/
+
+# Database backups
+*.sql
+*.sql.zip
+
+# Temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local testing files
+/check.php
+/test_db.php
