@@ -26,3 +26,5 @@ Thumbs.db
 # Local testing files
 /check.php
 /test_db.php
+!database/
+!database/*.sql
